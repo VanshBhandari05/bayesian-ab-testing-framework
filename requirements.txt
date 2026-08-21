@@ -1,0 +1,18 @@
+# Pinned to major versions: minor and patch updates are welcome, but a major
+# bump can change APIs or default behaviour, and this project's results are
+# meant to be reproducible.
+#
+# Verified against: numpy 2.4.6, scipy 1.17.1, pandas 2.3.3,
+#                   matplotlib 3.11.1, statsmodels 0.14.6, pytest 8.4.2
+#                   on Python 3.11.9.
+
+numpy>=2.0,<3.0
+scipy>=1.13,<2.0
+pandas>=2.2,<3.0
+matplotlib>=3.9,<4.0
+
+# Used only in the test suite, as an independent check on the from-scratch
+# statistics in src/frequentist.py. Nothing in src/ imports it.
+statsmodels>=0.14,<0.15
+
+pytest>=8.0,<9.0

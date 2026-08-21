@@ -1,0 +1,7 @@
+# Normalise line endings: store text as LF in the repository, check out native.
+# Without this, a repo authored on Windows shows every file as modified when
+# cloned on macOS or Linux.
+* text=auto eol=lf
+
+# Figures are binary and must never be line-ending converted.
+*.png binary
